@@ -1,8 +1,8 @@
 # Patient Management System — Microservices with Java Spring Boot, Kafka, gRPC & AWS
 
-A production-ready microservices-based **Patient Management System** built using **Spring Boot**, **Docker**, **Kafka**, **gRPC**, and deployed using **AWS CDK on LocalStack**.
+A production-ready, microservices-based Patient Management System that I built using Spring Boot, Docker, Kafka, gRPC, and deployed with AWS CDK on LocalStack.
 
-This project is based on the architecture taught in the *Build & Deploy a Production-Ready Patient Management System* course by **Chris Blakely** — extended and customized with additional modules and improvements.
+This project is based on a modern microservices architecture and includes my own design choices, custom modules, and improvements to make it scalable, reliable, and ready for real-world use.
 
 ---
 
